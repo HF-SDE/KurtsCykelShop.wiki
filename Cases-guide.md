@@ -11,7 +11,10 @@ In any case, the system can handle the end-to-end flow of getting a new order, d
 
 ## Features
 ### Orders overview
-The first page of the orders tab in the app is the overviews page.
+The first page of the orders tab in the app is the overviews page. 
+From there you can see order by status, time and search for specific orders.
+
+You can click on an order to visit see details about it, as well as create new orders. 
 
 
 
