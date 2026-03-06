@@ -6,11 +6,11 @@ This wiki is kept inside the repository so it can be versioned and reviewed in p
 
 ## Start Here
 
-- [Getting Started](Getting-Started.md)
-- [Architecture](Architecture.md)
-- [Backend Guide](Backend-Guide.md)
-- [App Guide](App-Guide.md)
-- [Contributing to the Wiki](Contributing-to-Wiki.md)
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Backend Guide](Backend-Guide)
+- [App Guide](App-Guide)
+- [Contributing to the Wiki](Contributing-to-Wiki)
 
 ## Scope
 
