@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 - Node.js 20+
