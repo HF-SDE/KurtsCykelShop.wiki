@@ -1,6 +1,6 @@
 # 📚 Wiki
 
-- [🏠 Home](Home.md)
+- [🏠 Home](Home)
 - [⚡ Getting Started](Getting-Started)
 - [🧭 Architecture](Architecture)
 - [🛠️ Backend Guide](Backend-Guide)
