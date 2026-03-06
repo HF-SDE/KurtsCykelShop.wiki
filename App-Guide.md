@@ -1,4 +1,4 @@
-## Key Locations
+## 📍 Key Locations
 
 - App root layout: `app/app/_layout.tsx`
 - Session context: `app/app/ctx.tsx`
@@ -6,20 +6,20 @@
 - Tab routes: `app/app/(auth)/(tabs)/`
 - API client: `app/utils/apiClient.ts`
 
-## Conventions
+## 📐 Conventions
 
 - Expo Router for navigation
 - NativeWind utility classes for styling
 - Gluestack UI components under `app/components/ui/`
 - Shared schema usage from `schemas/`
 
-## Session And API
+## 🔐 Session And API
 
 - Store token with secure storage hooks
 - Use `apiClient` for authenticated requests
 - Rely on configured refresh logic for 401 handling
 
-## Common Commands
+## 💻 Common Commands
 
 From `app/`:
 
@@ -35,8 +35,8 @@ npm run app:dev
 npm run app:dev:tunnel
 ```
 
-## Mobile Testing Tips
+## 📡 Mobile Testing Tips
 
-- ensure `EXPO_PUBLIC_API_URL` is correct
-- ensure ngrok and backend are both reachable
-- use seeded users for quick sign-in verification
+- ✅ ensure `EXPO_PUBLIC_API_URL` is correct
+- 🌍 ensure ngrok and backend are both reachable
+- 👤 use seeded users for quick sign-in verification
