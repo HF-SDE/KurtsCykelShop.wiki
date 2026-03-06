@@ -77,22 +77,22 @@ app/
     [id].tsx                   # case detail page
     actions/serviceOrders.ts   # paginated fetch action
   components/cases/
-    casesFilterDrawer.tsx
+    cases-filter-drawer.tsx
     case-row.tsx
-    DatePickerDrawer.tsx
+    date-picker-drawer.tsx
     new/
       createAction.ts
-      CustomerSearchSection.tsx
-      EmployeeSelectField.tsx
-      TaskTypeRadio.tsx
+      customer-search-section.tsx
+      employee-select-field.tsx
+      task-type-radio.tsx
     details/
-      CustomerInfoCard.tsx
-      DescriptionCard.tsx
-      EmployeeAssignmentCard.tsx
-      RepairsCard.tsx
-      AddRepairDrawer.tsx
-      ProductsCard.tsx
-      AddProductDrawer.tsx
+      customer-info-card.tsx
+      description-card.tsx
+      employee-assignment-card.tsx
+      repairs-card.tsx
+      add-repair-drawer.tsx
+      products-card.tsx
+      add-product-drawer.tsx
       complete-order-button.tsx
       cancel-order-button.tsx
   utils/apiClient.ts            # auth header + refresh handling
@@ -316,7 +316,7 @@ Coding conventions:
 
 Naming conventions:
 - Backend functions often use verb-style service names (`CreateServiceOrder`, `GetServiceOrderById`)
-- Frontend uses feature-component naming (`RepairsCard`, `AddRepairDrawer`)
+- Frontend uses feature-component naming (`repairs-card`, `addRepair-drawer`)
 - Status values must stay aligned across UI, schema, and service logic
 
 Branching and PR workflow:
