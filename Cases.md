@@ -153,13 +153,13 @@ How concepts interact:
 | `case/index.tsx` | Lists cases with search/filter/pagination | page, search, statuses, timeRange | case rows + total + hasMore |
 | `case/new.tsx` + `createAction.ts` | Creates service order with schema validation | customer fields/ID, description, date, assignee | POST `/service-orders`, navigates to detail |
 | `case/[id].tsx` | Detail orchestration + reload callbacks | `id` route param | full case detail cards |
-| `CustomerInfoCard` | Shows customer and updates estimated completion | date selection | PATCH `/service-orders/:id` |
-| `DescriptionCard` | Edits description | free-text description | PATCH `/service-orders/:id` |
-| `EmployeeAssignmentCard` | Changes assignee | selected employee | PATCH `/service-orders/:id` |
-| `RepairsCard` + `AddRepairDrawer` | Adds repair entries | title + description | POST `/service-orders/:id/repairs` |
-| `ProductsCard` + `AddProductDrawer` | Adds consumed parts via search/barcode | itemId + quantity | POST `/service-orders/:id/parts` |
-| `serviceOrder.service.ts` | Core business rules + Prisma access | validated payloads | tuple `[data,error]` results |
-| `servicePartsUsed.service.ts` | Inventory-integrated part consumption | serviceOrderId, itemId, qty, userId | parts record + inventory transaction |
+| `customer-info-card` | Shows customer and updates estimated completion | date selection | PATCH `/service-orders/:id` |
+| `description-card` | Edits description | free-text description | PATCH `/service-orders/:id` |
+| `employee-assignmentCard` | Changes assignee | selected employee | PATCH `/service-orders/:id` |
+| `repairs-card` + `AddRepairDrawer` | Adds repair entries | title + description | POST `/service-orders/:id/repairs` |
+| `products-card` + `AddProductDrawer` | Adds consumed parts via search/barcode | itemId + quantity | POST `/service-orders/:id/parts` |
+| `service-order.service.ts` | Core business rules + Prisma access | validated payloads | tuple `[data,error]` results |
+| `service-parts-used.service.ts` | Inventory-integrated part consumption | serviceOrderId, itemId, qty, userId | parts record + inventory transaction |
 | `serviceOrder.schemas.ts` | Shared contract validation | request payloads/queries | parse success or field errors |
 
 ## 6. Data Model
